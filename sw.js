@@ -1,6 +1,6 @@
 const PREFIX = 'bto-3d-viewer:' + self.registration.scope + ':'
-const CACHE = PREFIX + "d278845e"
-const FILES = ["./","assets/index-BdJVrw9r.css","assets/index-CJEfr9A4.js","assets/roomDetect-pb12MZhJ.js","index.html"].map((file) => new URL(file, self.registration.scope).href)
+const CACHE = PREFIX + "102e2219"
+const FILES = ["./","assets/index-Bh6RPBC5.js","assets/index-mEcJDvHR.css","assets/roomDetect-DUO4RIsG.js","index.html"].map((file) => new URL(file, self.registration.scope).href)
 const PAGE = new URL('index.html', self.registration.scope).href
 
 self.addEventListener('install', (event) => {
